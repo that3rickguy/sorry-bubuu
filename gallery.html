@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cherry ❤️ Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      min-height: 100vh;
+    }
+    h1 {
+      text-align: center;
+      color: #fff;
+      padding: 20px 10px 10px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      transform: rotate(-1deg);
+      transition: transform .3s ease;
+    }
+    .card:nth-child(even) { transform: rotate(1deg); }
+    .card:hover { transform: scale(1.05) rotate(0deg); }
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .back {
+      display: block;
+      text-align: center;
+      margin: 10px auto 25px;
+      background: #ff5c8a;
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 999px;
+      width: fit-content;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <h1>Our Cute Memories 💕</h1>
+  <div class="gallery">
+    <div class="card"><img src="assets/gallery/photo1.jpg" alt="memory 1"></div>
+    <div class="card"><img src="assets/gallery/photo2.jpg" alt="memory 2"></div>
+    <div class="card"><img src="assets/gallery/photo3.jpg" alt="memory 3"></div>
+    <div class="card"><img src="assets/gallery/photo4.jpg" alt="memory 4"></div>
+    <div class="card"><img src="assets/gallery/photo5.jpg" alt="memory 5"></div>
+    <div class="card"><img src="assets/gallery/photo6.jpg" alt="memory 6"></div>
+  </div>
+  <a class="back" href="index.html">Back to apology 🥺</a>
+</body>
+</html>
